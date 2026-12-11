@@ -9,8 +9,8 @@ export const PROJECTS: Project[] = [
     title: "SellSaver",
     badge: "6,5% конверсия в регистрацию",
     description:
-      "Спроектировала дашборды и 12+ пользовательских сценариев для платформы ценовой оптимизации. Лендинг дал 6,5% конверсию в регистрацию на старте.",
-    tags: ["B2b SaaS", "E-commerce", "Business Intelligence"],
+      "Переработала дашборд и спроектировала 12+ сценариев для продавцов на маркетплейсах. Автоодобрение скидок сэкономило одному из них до получаса в день.",
+    tags: ["B2B SaaS", "E-commerce", "Business Intelligence"],
     image: {
       src: "/images/projects/sellsaver.webp",
       width: 2400,
@@ -48,7 +48,7 @@ export const PROJECTS: Project[] = [
     title: "Мапинс",
     description:
       "Единолично отвечала за весь UX/UI продукта в течение года — от глубинных интервью до релиза: редактор карт, дизайн-система и лендинг, ставший основным источником лидов.",
-    tags: ["B2b SaaS", "PropTech", "Mapping"],
+    tags: ["B2B SaaS", "PropTech", "Mapping"],
     badge: "Единственный дизайнер",
     image: { src: "/images/projects/mapins-cover.svg", width: 1000, height: 620 },
     href: ROUTES.project("mapins"),

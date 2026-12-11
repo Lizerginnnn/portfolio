@@ -3,9 +3,9 @@ import { fontVariables } from "./fonts";
 import "@/styles/main.scss";
 
 export const metadata: Metadata = {
-  title: "Кондратьева Елизавета — UX/UI-дизайнер",
+  title: "Кондратьева Елизавета — Продуктовый дизайнер",
   description:
-    "Портфолио UX/UI-дизайнера: B2B, EdTech и e-commerce. Проекты SellSaver, HairGrad, Newdex, «Смарт» и «Мапинс».",
+    "Портфолио продуктового дизайнера: B2B, EdTech и e-commerce. Проекты SellSaver, HairGrad, Newdex, «Смарт» и «Мапинс».",
 };
 
 export const viewport: Viewport = {

@@ -11,7 +11,7 @@ function HeroFact({ fact, className }: { fact: Fact; className?: string }) {
         {fact.title.map((part, i) => (i % 2 === 1 ? <strong key={i}>{part}</strong> : part))}
       </Typography>
       {fact.description && (
-        <Typography variant="t3" color="grey-4">
+        <Typography variant="t3" color="grey-6">
           {fact.description}
         </Typography>
       )}

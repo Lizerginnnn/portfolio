@@ -8,6 +8,8 @@
 
   // Отступы и интервалы между секциями по фреймам 393 / 768 / 1280 / 1440 / 1920
   &__main {
+    --home-column-gap: clamp(32px, 3.2vw, 41px);
+
     display: flex;
     flex-direction: column;
     gap: 32px;

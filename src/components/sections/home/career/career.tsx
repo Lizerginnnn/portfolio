@@ -11,7 +11,7 @@ export function Career() {
   return (
     <section id={SECTION_IDS.experience} className="career" aria-label="Опыт и образование">
       <div className="career__column career__column--experience">
-        <SectionHeading label="опыт работы" title="3+ года в дизайне" size={HEADING_SIZE} />
+        <SectionHeading label="опыт работы" title="4 года в дизайне" size={HEADING_SIZE} />
         <ol className="career__timeline">
           {EXPERIENCE.map((job) => (
             <li key={job.period} className="career__job">

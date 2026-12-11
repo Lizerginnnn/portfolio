@@ -38,47 +38,21 @@
     gap: 8px 12px;
   }
 
-  // город и описание — <Typography color="blue-200">, в макете с прозрачностью 50%
   &__muted {
-    opacity: 0.5;
+    opacity: 0.85;
   }
 
   &__role {
     font-family: var(--font-mono);
     font-weight: 400;
-    // 36px на 393; на узких телефонах (320) чуть уменьшаем, чтобы не вылезать из карточки
-    font-size: clamp(28px, calc(9vw + 1px), 36px);
-    line-height: 1.1;
-    letter-spacing: -1.5px;
+    font-size: clamp(28px, 9vw, 48px);
+    line-height: 1.08;
+    letter-spacing: -0.04em;
     color: var(--grey-0);
-    white-space: nowrap;
+    text-wrap: balance;
 
     @include mq(lg) {
-      font-size: 52px;
-      line-height: 96px;
-      letter-spacing: -2.18px;
-    }
-
-    @include mq(xl) {
-      font-size: 72px;
-    }
-
-    @include mq(xxl) {
-      font-size: 80px;
-    }
-  }
-
-  &__desktop-only {
-    display: none;
-
-    @include mq(lg) {
-      display: inline;
-    }
-  }
-
-  &__mobile-only {
-    @include mq(lg) {
-      display: none;
+      font-size: clamp(48px, 4vw, 72px);
     }
   }
 

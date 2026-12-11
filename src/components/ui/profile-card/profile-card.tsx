@@ -20,10 +20,7 @@ export function ProfileCard({ className }: { className?: string }) {
         {/* Моно-заголовок h-accent: на мобильных размер плавающий — задаётся в profile-card.scss */}
         <p className="profile-card__role">{PERSON.role}</p>
         <Typography variant={{ base: "t3", lg: "t2" }} color="blue-200" className="profile-card__muted">
-          Проектирую цифровые продукты c 2022 года<span className="profile-card__mobile-only">. </span>
-          <br className="profile-card__desktop-only" />
-          Опыт в B2B, EdTech и e-commerce: делала все от лендингов <br className="profile-card__desktop-only" />
-          до многоуровневых систем и мобильных приложений.
+          4 года проектирую сложные рабочие интерфейсы. Опыт в B2B SaaS, EdTech и e-commerce: от дашбордов продавцов до журналов преподавателей
         </Typography>
       </div>
 

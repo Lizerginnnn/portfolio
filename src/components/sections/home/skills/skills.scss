@@ -4,27 +4,17 @@
   display: flex;
   flex-direction: column;
   gap: 16px;
+  margin-bottom: 20px;
 
   @include mq(md) {
     gap: 24px;
   }
 
   @include mq(lg) {
-    flex-direction: row;
-    align-items: flex-start;
-    justify-content: space-between;
-    gap: 32px;
-  }
-
-  &__heading {
-    @include mq(lg) {
-      flex: none;
-      width: 159px;
-    }
-
-    @include mq(xxl) {
-      width: 407px;
-    }
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    align-items: start;
+    gap: var(--home-column-gap);
   }
 
   &__accordion {
@@ -38,17 +28,13 @@
 
     @include mq(lg) {
       display: grid;
-      grid-template-columns: 320px 328px minmax(219px, 1fr);
-      gap: 12px;
-      width: 991px;
-      max-width: 100%;
-      padding-top: 38px;
-    }
-
-    @include mq(xxl) {
-      grid-template-columns: 320px 328px 219px;
+      grid-column: 2 / -1;
+      grid-template-columns: repeat(3, minmax(0, max-content));
       justify-content: space-between;
-      width: 1193px;
+      text-align: left;
+      gap: clamp(20px, 2vw, 40px);
+      padding-top: 38px;
+      overflow-wrap: anywhere;
     }
   }
 

@@ -23,7 +23,7 @@ $row-from: 980px;
   @include mq($row-from) {
     flex-direction: row;
     align-items: flex-start;
-    gap: clamp(32px, 3.2vw, 41px);
+    gap: var(--home-column-gap);
   }
 
   &__column {

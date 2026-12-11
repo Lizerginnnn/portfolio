@@ -1,7 +1,3 @@
-/**
- * Тексты главной. Взяты из десктоп-макета (1440) — в мобильных фреймах
- * у части карточек проектов стоят заглушки-копии, поэтому источник истины — десктоп.
- */
 import type { Education, Fact, FooterContent, Job, SkillGroup } from "@/types";
 
 export const FACTS: Fact[] = [

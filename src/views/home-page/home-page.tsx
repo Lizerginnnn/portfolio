@@ -9,8 +9,8 @@ export function HomePage() {
       <Header />
       <main className="home-page__main">
         <Hero />
-        <Skills />
         <Projects />
+        <Skills />
         <Career />
       </main>
       <Footer />
